@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:ovidsp.ovid.com)",
+      "WebFetch(domain:site.ovid.com)",
+      "Skill(update-config)",
+      "Skill(update-config:*)",
+      "Bash(npx -y chrome-devtools-mcp@latest --help)"
+    ]
+  }
+}
